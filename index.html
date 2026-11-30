@@ -345,6 +345,9 @@ section{padding:130px 0;position:relative;}
   background:var(--grad);opacity:0;transition:opacity .4s;
 }
 .skill-card:hover::after{opacity:1;}
+.skill-img{position:relative;margin:-28px -26px 20px;height:120px;overflow:hidden;border-radius:18px 18px 0 0}
+.skill-img img{width:100%;height:100%;object-fit:cover;opacity:.85;filter:saturate(1.1)}
+.skill-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(4,20,26,.55))}
 .skill-head{
   display:flex;align-items:center;gap:11px;margin-bottom:20px;
 }
@@ -688,6 +691,7 @@ section{padding:130px 0;position:relative;}
 
       <div class="skills-grid">
         <div class="skill-card">
+          <div class="skill-img"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" alt="Languages" loading="lazy"></div>
           <div class="skill-head"><span class="skill-dot"></span><h3>Languages</h3></div>
           <div class="chips">
             <span class="chip">JavaScript</span>
@@ -698,6 +702,7 @@ section{padding:130px 0;position:relative;}
         </div>
 
         <div class="skill-card">
+          <div class="skill-img"><img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=1200&q=80" alt="Frontend" loading="lazy"></div>
           <div class="skill-head"><span class="skill-dot"></span><h3>Frontend</h3></div>
           <div class="chips">
             <span class="chip">React.js</span>
@@ -707,6 +712,7 @@ section{padding:130px 0;position:relative;}
         </div>
 
         <div class="skill-card">
+          <div class="skill-img"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80" alt="Backend" loading="lazy"></div>
           <div class="skill-head"><span class="skill-dot"></span><h3>Backend</h3></div>
           <div class="chips">
             <span class="chip">Node.js</span>
@@ -717,6 +723,7 @@ section{padding:130px 0;position:relative;}
         </div>
 
         <div class="skill-card">
+          <div class="skill-img"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80" alt="AI &amp; Automation" loading="lazy"></div>
           <div class="skill-head"><span class="skill-dot"></span><h3>AI &amp; Automation</h3></div>
           <div class="chips">
             <span class="chip">LLM APIs (Gemini, OpenAI, Groq)</span>
@@ -728,6 +735,7 @@ section{padding:130px 0;position:relative;}
         </div>
 
         <div class="skill-card">
+          <div class="skill-img"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80" alt="Data &amp; Cloud" loading="lazy"></div>
           <div class="skill-head"><span class="skill-dot"></span><h3>Data &amp; Cloud</h3></div>
           <div class="chips">
             <span class="chip">Firebase</span>
@@ -737,6 +745,7 @@ section{padding:130px 0;position:relative;}
         </div>
 
         <div class="skill-card">
+          <div class="skill-img"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Tools" loading="lazy"></div>
           <div class="skill-head"><span class="skill-dot"></span><h3>Tools</h3></div>
           <div class="chips">
             <span class="chip">Git</span>
