@@ -329,7 +329,7 @@ section{padding:130px 0;position:relative;}
 /* ============ SKILLS ============ */
 .skills-grid{
   display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-  gap:20px;margin-top:56px;
+  gap:20px;margin-top:56px;align-items:start;
 }
 .skill-card{
   position:relative;border-radius:18px;padding:28px 26px;
@@ -349,7 +349,7 @@ section{padding:130px 0;position:relative;}
 .skill-img img{width:100%;height:100%;object-fit:cover;opacity:.85;filter:saturate(1.1)}
 .skill-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(4,20,26,.55))}
 .skill-head{
-  display:flex;align-items:center;gap:11px;margin-bottom:20px;
+  display:flex;align-items:center;gap:11px;margin-bottom:10px;
 }
 .skill-dot{
   width:9px;height:9px;border-radius:50%;background:var(--grad);
@@ -358,6 +358,9 @@ section{padding:130px 0;position:relative;}
 .skill-head h3{
   font-family:'Space Grotesk',sans-serif;font-size:.95rem;font-weight:600;
   letter-spacing:.02em;
+}
+.skill-desc{
+  font-size:.88rem;color:var(--muted);line-height:1.55;margin:0 0 18px;
 }
 .chips{display:flex;flex-wrap:wrap;gap:8px;}
 .chip{
@@ -693,6 +696,7 @@ section{padding:130px 0;position:relative;}
         <div class="skill-card">
           <div class="skill-img"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" alt="Languages" loading="lazy"></div>
           <div class="skill-head"><span class="skill-dot"></span><h3>Languages</h3></div>
+          <p class="skill-desc">Core languages I build with, every single day.</p>
           <div class="chips">
             <span class="chip">JavaScript</span>
             <span class="chip">Python</span>
@@ -704,6 +708,7 @@ section{padding:130px 0;position:relative;}
         <div class="skill-card">
           <div class="skill-img"><img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=1200&q=80" alt="Frontend" loading="lazy"></div>
           <div class="skill-head"><span class="skill-dot"></span><h3>Frontend</h3></div>
+          <p class="skill-desc">Responsive, app-like interfaces with modern frameworks.</p>
           <div class="chips">
             <span class="chip">React.js</span>
             <span class="chip">Next.js</span>
@@ -714,6 +719,7 @@ section{padding:130px 0;position:relative;}
         <div class="skill-card">
           <div class="skill-img"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80" alt="Backend" loading="lazy"></div>
           <div class="skill-head"><span class="skill-dot"></span><h3>Backend</h3></div>
+          <p class="skill-desc">APIs, servers and data layers that scale.</p>
           <div class="chips">
             <span class="chip">Node.js</span>
             <span class="chip">Express</span>
@@ -725,6 +731,7 @@ section{padding:130px 0;position:relative;}
         <div class="skill-card">
           <div class="skill-img"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80" alt="AI &amp; Automation" loading="lazy"></div>
           <div class="skill-head"><span class="skill-dot"></span><h3>AI &amp; Automation</h3></div>
+          <p class="skill-desc">LLM apps, agents and workflows that save hours.</p>
           <div class="chips">
             <span class="chip">LLM APIs (Gemini, OpenAI, Groq)</span>
             <span class="chip">RAG</span>
@@ -737,6 +744,7 @@ section{padding:130px 0;position:relative;}
         <div class="skill-card">
           <div class="skill-img"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80" alt="Data &amp; Cloud" loading="lazy"></div>
           <div class="skill-head"><span class="skill-dot"></span><h3>Data &amp; Cloud</h3></div>
+          <p class="skill-desc">Databases, auth and realtime cloud backends.</p>
           <div class="chips">
             <span class="chip">Firebase</span>
             <span class="chip">Supabase</span>
@@ -747,6 +755,7 @@ section{padding:130px 0;position:relative;}
         <div class="skill-card">
           <div class="skill-img"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Tools" loading="lazy"></div>
           <div class="skill-head"><span class="skill-dot"></span><h3>Tools</h3></div>
+          <p class="skill-desc">Version control, deployment and desktop builds.</p>
           <div class="chips">
             <span class="chip">Git</span>
             <span class="chip">GitHub</span>
@@ -1301,6 +1310,7 @@ section{padding:130px 0;position:relative;}
 
     /* Chips pop */
     gsap.from('.chip', {
+      immediateRender: false,
       scale: 0.8,
       opacity: 0,
       duration: 0.5,
