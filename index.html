@@ -474,6 +474,39 @@ section{padding:130px 0;position:relative;}
   color:var(--g1);font-weight:600;
 }
 
+/* ============ HIGHLIGHTS ============ */
+.hl-grid{
+  display:grid;grid-template-columns:.85fr 1.15fr;gap:26px;align-items:stretch;
+}
+.hl-poster{
+  border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+}
+.hl-poster img{width:100%;height:100%;object-fit:cover;display:block;}
+.hl-body{display:flex;flex-direction:column;gap:26px;}
+.hl-card{
+  border:1px solid var(--line);border-radius:var(--radius);
+  background:linear-gradient(160deg,rgba(255,255,255,.055),rgba(255,255,255,.012));
+  padding:32px;backdrop-filter:blur(14px);
+}
+.hl-card p{color:var(--muted);font-size:1.03rem;line-height:1.8;}
+.hl-card p strong{color:var(--text);font-weight:600;}
+.hl-facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;}
+.hl-btn{margin-top:26px;}
+.hl-gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.hl-photo{border-radius:18px;overflow:hidden;border:1px solid var(--line);aspect-ratio:3/2;}
+.hl-photo.wide{grid-column:1/-1;aspect-ratio:16/8;}
+.hl-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease);}
+.hl-photo:hover img{transform:scale(1.05);}
+@media (max-width:900px){
+  .hl-grid{grid-template-columns:1fr;}
+  .hl-poster{aspect-ratio:4/5;max-height:540px;}
+}
+@media (max-width:640px){
+  .hl-gallery{grid-template-columns:1fr;}
+  .hl-photo.wide{aspect-ratio:3/2;}
+  .hl-card{padding:26px;}
+}
+
 /* ============ TIMELINE ============ */
 .timeline{position:relative;margin-top:60px;padding-left:34px;}
 .timeline::before{
@@ -578,6 +611,7 @@ section{padding:130px 0;position:relative;}
       <a href="#about" data-scroll>About</a>
       <a href="#skills" data-scroll>Skills</a>
       <a href="#projects" data-scroll>Projects</a>
+      <a href="#highlights" data-scroll>Highlights</a>
       <a href="#experience" data-scroll>Experience</a>
     </nav>
     <a href="#contact" class="nav-cta" data-scroll>Let's talk</a>
@@ -919,10 +953,63 @@ section{padding:130px 0;position:relative;}
     </div>
   </section>
 
+  <!-- ============ HIGHLIGHTS ============ -->
+  <section id="highlights">
+    <div class="container">
+      <span class="sec-label" data-reveal>04 — Highlights</span>
+      <h2 class="sec-title" data-reveal>Top 3 Winner — <span class="grad">Central India Hackathon</span> (CIH 2.0)</h2>
+
+      <div class="hl-grid">
+        <div class="hl-poster" data-reveal>
+          <img src="images/cih-poster.jpg" alt="Central India Hackathon 2.0 winners poster featuring Team Code Hawks" loading="lazy" />
+        </div>
+
+        <div class="hl-body">
+          <div class="hl-card" data-reveal>
+            <p>
+              From <strong>800+ teams</strong> to the <strong>Top 3</strong>. Our team <strong>Code Hawks</strong>
+              (GH Raisoni, Nagpur) built a working prototype in a <strong>24-hour sprint</strong> at
+              Suryodaya College of Engineering &amp; Technology, Nagpur — and took home a
+              <strong>₹10,000 prize</strong>.
+            </p>
+            <div class="hl-facts">
+              <span class="tag">800+ teams</span>
+              <span class="tag">24-hour sprint</span>
+              <span class="tag">Team Code Hawks</span>
+              <span class="tag">₹10,000 prize</span>
+            </div>
+            <a class="btn btn-ghost magnetic hl-btn" href="https://www.linkedin.com/posts/devesh-kumar-169771259_hackathonvictory-cih2025-innovation-ugcPost-7346774962596139008-uYhn/" target="_blank" rel="noopener">
+              View the LinkedIn post
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+            </a>
+          </div>
+
+          <div class="hl-gallery">
+            <div class="hl-photo" data-reveal>
+              <img src="images/cih-cheque.jpg" alt="Team Code Hawks holding the ₹10,000 prize cheque" loading="lazy" />
+            </div>
+            <div class="hl-photo" data-reveal>
+              <img src="images/cih-team.jpg" alt="Team Code Hawks building their prototype during the 24-hour sprint" loading="lazy" />
+            </div>
+            <div class="hl-photo" data-reveal>
+              <img src="images/cih-pitch.jpg" alt="Pitch presentation at the Central India Hackathon finale" loading="lazy" />
+            </div>
+            <div class="hl-photo" data-reveal>
+              <img src="images/cih-hall.jpg" alt="Participants gathered at the Central India Hackathon venue" loading="lazy" />
+            </div>
+            <div class="hl-photo wide" data-reveal>
+              <img src="images/cih-group.jpg" alt="All winning teams on stage at the Central India Hackathon awards ceremony" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ EXPERIENCE ============ -->
   <section id="experience">
     <div class="container">
-      <span class="sec-label" data-reveal>04 — Experience</span>
+      <span class="sec-label" data-reveal>05 — Experience</span>
       <h2 class="sec-title" data-reveal>Where I've <span class="grad">been building</span></h2>
 
       <div class="timeline">
@@ -953,7 +1040,7 @@ section{padding:130px 0;position:relative;}
   <!-- ============ CONTACT ============ -->
   <section class="contact" id="contact">
     <div class="container">
-      <span class="sec-label" data-reveal>05 — Contact</span>
+      <span class="sec-label" data-reveal>06 — Contact</span>
       <h2 class="sec-title" data-reveal>Let's build <span class="grad">something</span>.</h2>
       <p class="contact-sub" data-reveal>
         Got a website, an AI tool or an automation in mind? I'm currently open to
