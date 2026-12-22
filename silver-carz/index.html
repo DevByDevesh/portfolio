@@ -1,220 +1,87 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Silver Carz — Self-Drive Car Rental, Nagpur</title>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
+<title>Silver Carz — Self Drive Car Rental, Nagpur</title>
 <style>
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{background:#070708;color:#f5f6f7;font-family:Archivo,system-ui,sans-serif;overflow-x:clip}
-.wrap{max-width:72rem;margin:auto;padding:0 1rem}.chrome{background:linear-gradient(180deg,#fff,#d7dbe0 38%,#7d848d 55%,#e8ecf0 72%,#9aa1a9);-webkit-background-clip:text;color:transparent}
-.redt{background:linear-gradient(180deg,#ff5a4d,#e10600 55%,#8f0400);-webkit-background-clip:text;color:transparent}
-nav{position:fixed;top:0;left:0;right:0;z-index:40}.navin{margin-top:.75rem;border:1px solid #ffffff1a;background:#0009;backdrop-filter:blur(16px);border-radius:1rem;padding:.6rem 1rem;display:flex;justify-content:space-between;align-items:center}
-.logo{font-size:1.15rem;font-weight:900;font-style:italic;line-height:1}.logo small{display:block;font-size:10px;letter-spacing:.28em;color:#9aa1a9;font-style:normal;margin-top:3px}
-.links{display:flex;gap:1.5rem;font-size:.9rem;font-weight:600}.links a{color:#d4d4d8;text-decoration:none}
-.btn{background:#e10600;color:#fff;border:0;border-radius:.8rem;padding:.6rem 1rem;font-weight:900;font-style:italic;cursor:pointer;text-decoration:none;display:inline-block;position:relative;overflow:hidden}
-.btn:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:#fff6;transform:skewX(-20deg);animation:shine 2.6s infinite}
-@keyframes shine{to{left:130%}}
-.phone{border:1px solid #ffffff26;border-radius:.8rem;padding:.55rem .8rem;color:#fff;text-decoration:none;font-weight:700;margin-right:.5rem}
-.hero{position:relative;min-height:100vh;background:url('https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1800&q=80') 62% center/cover}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000,#0008 55%,transparent),linear-gradient(0deg,#070708,transparent 50%,#0008)}
-.hero .wrap{position:relative;padding-top:9rem;padding-bottom:7rem}
-.pill{display:inline-flex;gap:.5rem;border:1px solid #ffffff33;background:#0008;border-radius:999px;padding:.4rem .8rem;font-size:.75rem;font-weight:700}
-.dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 #22c55e88;animation:pulse 1.8s infinite}@keyframes pulse{to{box-shadow:0 0 0 10px transparent}}
-h1{font-size:clamp(3.2rem,10vw,6rem);line-height:.88;font-weight:900;font-style:italic;margin-top:1.2rem}
-.hero p{max-width:28rem;color:#e4e4e7;margin-top:1.2rem;font-size:1.05rem}.sub{color:#a1a1aa;font-weight:600;font-size:.9rem}
-.ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}.big{padding:.9rem 1.7rem;border-radius:1rem;font-size:1rem}
-.glass{border:1px solid #ffffff40;background:#0008;backdrop-filter:blur(8px);color:#fff;border-radius:1rem;padding:.9rem 1.5rem;font-weight:700;text-decoration:none}
-.stats{display:flex;flex-wrap:wrap;gap:2rem;margin-top:2.5rem}.stats b{font-size:1.25rem;font-style:italic;display:block}.stats span{font-size:.75rem;color:#a1a1aa;font-weight:600}
-.marquee{background:#e10600;transform:rotate(-1deg);padding:.5rem 0;overflow:hidden;white-space:nowrap;font-weight:900;font-style:italic;letter-spacing:.05em}
-.marquee div{display:inline-block;animation:mq 22s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
-section{padding-top:3.5rem}h2{font-size:clamp(2rem,5vw,3rem);font-weight:900;font-style:italic}
-.panel{background:#121214;border:1px solid #ffffff1a;border-radius:1.5rem;padding:1.4rem}
-.picker{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.8rem;margin-top:1rem}
-label{font-size:.72rem;font-weight:800;color:#9aa1a9;text-transform:uppercase}input,select,textarea{width:100%;margin-top:.3rem;background:#0006;border:1px solid #ffffff26;border-radius:.8rem;padding:.65rem .8rem;color:#fff;font:inherit;color-scheme:dark}
-.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem}.dim{color:#9aa1a9;font-size:.9rem;font-weight:600}
-.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}.tab{border:1px solid #ffffff26;background:none;color:#d4d4d8;border-radius:999px;padding:.6rem 1.2rem;font-weight:900;font-style:italic;cursor:pointer}.tab.on{background:#e10600;color:#fff;border-color:#e10600}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.25rem;margin-top:1.5rem}
-.card{background:#121214;border:1px solid #ffffff1a;border-radius:1.5rem;overflow:hidden;transition:.3s}.card:hover{transform:translateY(-6px);border-color:#e106008c}
-.card .im{position:relative;height:12rem}.card img{width:100%;height:100%;object-fit:cover;transition:.7s}.card:hover img{transform:scale(1.07)}
-.card.locked img{filter:grayscale(1)}.im:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000d,transparent 55%)}
-.tag{position:absolute;top:.8rem;left:.8rem;z-index:2;background:#e10600;border-radius:999px;padding:.25rem .7rem;font-size:11px;font-weight:900;font-style:italic}
-.status{position:absolute;top:.8rem;right:.8rem;z-index:2;background:#16a34a;border-radius:999px;padding:.25rem .7rem;font-size:11px;font-weight:900}.status.b{background:#dc2626}
-.cname{position:absolute;left:1rem;bottom:.8rem;z-index:2;font-size:1.25rem;font-weight:900;font-style:italic}.cname small{display:block;font-size:.72rem;color:#d4d4d8;font-style:normal}
-.cprice{position:absolute;right:1rem;bottom:.8rem;z-index:2;text-align:right;font-size:1.5rem;font-weight:900;font-style:italic}.cprice small{display:block;font-size:11px;color:#d4d4d8}
-.cbody{padding:1rem}.specs{display:flex;flex-wrap:wrap;gap:.9rem;font-size:13px;font-weight:600;color:#d4d4d8}
-.st{margin-top:.8rem;font-size:13px;font-weight:700;color:#22c55e}.st.r{color:#f87171}
-.row{display:flex;gap:.5rem;margin-top:1rem}.det{flex:1;background:none;border:1px solid #ffffff33;color:#fff;border-radius:.8rem;padding:.8rem;font-weight:900;font-style:italic;cursor:pointer}
-.book{flex:1.4;padding:.8rem}.book:disabled{background:#3f3f46;cursor:not-allowed}.book:disabled:after{display:none}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-top:2rem}
-.step{position:relative;overflow:hidden;background:#121214;border:1px solid #ffffff1a;border-radius:1.5rem;padding:1.5rem}.step i{position:absolute;right:-.5rem;top:-1rem;font-size:4.5rem;font-weight:900;font-style:italic;color:#ffffff0d}
-.step h3{font-style:italic;margin:.8rem 0 .4rem}.step p{color:#a1a1aa;font-size:.9rem;line-height:1.6}
-.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1rem}.trust div{background:#121214;border:1px solid #ffffff1a;border-radius:1rem;padding:1rem}.trust p{color:#a1a1aa;font-size:.8rem;margin-top:.3rem}
-.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem 2.5rem;background:#121214;border:1px solid #ffffff1a;border-radius:1.5rem;padding:2rem;margin-top:2rem;font-size:.9rem;color:#d4d4d8;line-height:1.6}
-.cta{position:relative;overflow:hidden;border-radius:2rem;border:1px solid #7f1d1d;background:url('https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1600&q=80') center/cover;margin:5rem 0}
-.cta:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000,#000bf 60%,#0004)}.cta .in{position:relative;padding:3rem}
-footer{border-top:1px solid #ffffff1a;padding:1.5rem 0 6rem;color:#a1a1aa;font-size:.9rem}
-dialog{background:#101012;color:#fff;border:1px solid #ffffff1a;border-radius:1.5rem;padding:0;max-width:36rem;width:94vw;margin:auto;max-height:94dvh;overflow:auto}
-dialog::backdrop{background:#000bf;backdrop-filter:blur(6px)}.mhead{position:relative;height:9rem}.mhead img{width:100%;height:100%;object-fit:cover}.mhead:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101012,transparent)}
-.mhead h3{position:absolute;left:1.2rem;bottom:.8rem;z-index:2;font-size:1.5rem;font-style:italic}.x{position:absolute;top:.8rem;right:.8rem;z-index:3;width:2.5rem;height:2.5rem;border-radius:50%;border:0;background:#0009;color:#fff;cursor:pointer}
-.mbody{padding:1.4rem}.prog{display:flex;gap:.4rem;padding:1rem 1.4rem 0}.prog i{height:6px;flex:1;border-radius:99px;background:#3f3f46}.prog i.on{background:#e10600}
-.sum{background:#0005;border:1px solid #ffffff1a;border-radius:1rem;padding:1rem;margin-top:1rem;font-size:.9rem}.sum div{display:flex;justify-content:space-between;padding:.25rem 0}.green{color:#22c55e;font-weight:800}
-.sticky{display:none}
-@media(max-width:760px){.links,.phone{display:none}.sticky{display:flex;gap:.5rem;position:fixed;left:.7rem;right:.7rem;bottom:.7rem;z-index:40}.sticky a{flex:1;text-align:center;padding:.9rem;border-radius:1rem;font-weight:900;font-style:italic;text-decoration:none;color:#fff}.sticky .call{border:1px solid #ffffff33;background:#000d}.sticky .bk{flex:1.4;background:#e10600}}
+*{box-sizing:border-box;margin:0;font-family:Inter,system-ui,Arial,sans-serif}
+body{background:#070708;color:#fff}
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;padding:90px 6vw;background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.25)),url('https://images10.gaadi.com/usedcar_image/D637A029-73C1-4B7A-BF41-F36682AEE3D4/original/ac6d8cb4-1883-4fe7-a3d5-8220469c2a0d.png') center/cover;animation:zoom 14s ease-in-out infinite alternate}
+@keyframes zoom{from{background-size:100%}to{background-size:112%}}
+.logo{position:fixed;top:0;left:0;right:0;padding:16px 6vw;display:flex;justify-content:space-between;background:rgba(0,0,0,.72);backdrop-filter:blur(10px);z-index:9}
+.logo b{font-size:24px}.logo span{color:#e11d2e}
+h1{font-size:clamp(44px,8vw,96px);line-height:.95;text-transform:uppercase}
+h1 em{color:#e11d2e;font-style:normal}
+.hero p{max-width:560px;color:#ddd;margin:20px 0;font-size:18px}
+.btn{background:#e11d2e;color:#fff;border:0;padding:15px 26px;border-radius:999px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block}
+.btn:disabled{background:#444;cursor:not-allowed}
+.sec{padding:70px 6vw}h2{font-size:clamp(30px,5vw,52px);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.card{background:#141416;border:1px solid #2a2a2e;border-radius:20px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:#e11d2e}
+.card img{width:100%;height:190px;object-fit:cover}
+.card .b{padding:20px}.price{font-size:26px;font-weight:900}.price small{font-size:13px;color:#aaa}
+.badge{float:right;background:#16a34a;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:800}
+.badge.booked{background:#e11d2e}
+dialog{background:#141416;color:#fff;border:1px solid #333;border-radius:20px;padding:28px;max-width:480px;width:92vw;margin:auto}
+dialog::backdrop{background:rgba(0,0,0,.8)}
+label{display:block;margin:14px 0 6px;color:#bbb;font-size:14px}
+input{width:100%;padding:13px;border-radius:10px;border:1px solid #333;background:#0b0b0c;color:#fff}
+.terms{color:#bbb;line-height:1.8;max-width:900px}
+footer{padding:40px 6vw;border-top:1px solid #222;color:#999}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;padding:15px 20px;border-radius:999px;font-weight:900;text-decoration:none;z-index:9}
 </style></head><body>
-<nav><div class="wrap"><div class="navin">
-<div class="logo"><span class="chrome">SILVER</span> <span class="redt">CARZ</span><small>SELF-DRIVE · NAGPUR</small></div>
-<div class="links"><a href="#fleet">Cars</a><a href="#how">How It Works</a><a href="#terms">Terms</a><a href="#contact">Contact</a></div>
-<div><a class="phone" href="tel:+919028468412">☎ 9028468412</a><a class="btn" href="#fleet">BOOK NOW</a></div>
-</div></div></nav>
-
-<header class="hero"><div class="wrap">
-<span class="pill"><span class="dot"></span><span id="free">9 of 9 cars available right now in Nagpur</span></span>
-<h1><span class="chrome">DRIVE YOUR</span><br><span class="redt">DREAMS.</span></h1>
-<p>Self-drive cars in Nagpur — Thar, Scorpio, SUV, Sedan, Hatchback &amp; Luxury. Pick your date &amp; time, pay a small advance, and the car is locked for you.</p>
-<p class="sub">Unlimited Journeys, Unbeatable Prices · Your Key to Freedom</p>
-<div class="ctas"><a class="btn big" href="#fleet">SEE AVAILABLE CARS →</a><a class="glass" href="https://wa.me/919028468412?text=Hi%20Silver%20Carz!%20I%20want%20to%20book%20a%20self-drive%20car%20in%20Nagpur.">WhatsApp Us</a></div>
-<div class="stats"><div><b>1,097+</b><span>Instagram Family</span></div><div><b>9 Cars</b><span>Ready Fleet</span></div><div><b>35+</b><span>Instagram Posts</span></div><div><b>Nagpur</b><span>Pickup City</span></div></div>
-</div></header>
-<div class="marquee"><div id="mq"></div></div>
-
-<div class="wrap">
-<section><div class="panel"><h2 style="font-size:1.25rem">When do you need the car? <span class="redt">Check live availability</span></h2>
-<div class="picker">
-<label>Pickup Date<input type="date" id="pd"></label><label>Pickup Time<input type="time" id="pt"></label>
-<label>Return Date<input type="date" id="rd"></label><label>Return Time<input type="time" id="rt"></label></div>
-<p class="dim" id="avail" style="margin-top:.8rem"></p></div></section>
-
-<section id="fleet"><div class="head"><div><h2><span class="chrome">OUR</span> <span class="redt">FLEET</span></h2><p class="dim">Per-day prices · Advance sirf 30% · Baaki pickup par</p></div>
-<label>Sort <select id="sort" style="width:auto"><option value="pop">Popular</option><option value="lo">Price: Low → High</option><option value="hi">Price: High → Low</option></select></label></div>
-<div class="tabs" id="tabs"></div><div class="grid" id="grid"></div></section>
-
-<section id="how"><h2><span class="chrome">BOOK IN</span> <span class="redt">3 STEPS</span></h2>
-<div class="steps">
-<div class="step"><i>01</i><h3>🔑 Pick Car, Date &amp; Time</h3><p>Choose your car and exact pickup-return time. Live availability dikhta hai — jo booked hai, wo locked dikhta hai.</p></div>
-<div class="step"><i>02</i><h3>💳 Pay Small Advance</h3><p>Sirf 30% advance online (UPI / Card) se car confirm hoti hai. Advance milte hi car aapke liye lock ho jati hai.</p></div>
-<div class="step"><i>03</i><h3>📍 Pickup &amp; Drive</h3><p>Driving licence + ID dikhao, refundable deposit do, baaki amount pickup par — aur nikal pado. Unlimited journeys!</p></div></div>
-<div class="trust">
-<div><b>🛡 Sanitized &amp; Maintained</b><p>Har trip se pehle deep-clean + full check</p></div>
-<div><b>✓ No Hidden Charges</b><p>Per-day price clear, sab kuch upfront</p></div>
-<div><b>☎ Call Support</b><p>Raaste me dikkat? Ek call, hum haazir</p></div>
-<div><b>📍 Nagpur Pickup</b><p>City pickup points + doorstep option</p></div></div></section>
-
-<section id="terms"><h2><span class="chrome">TERMS &amp;</span> <span class="redt">CONDITIONS</span></h2><div class="terms" id="termsBox"></div></section>
-
-<section id="contact"><div class="cta"><div class="in">
-<p style="font-weight:700">1,097+ followers on Instagram <span style="color:#e10600">@silvercarzz</span></p>
-<h2 style="font-size:clamp(2.2rem,6vw,3.8rem);line-height:.95;margin-top:.7rem"><span class="chrome">YOUR KEY TO</span><br><span class="redt">FREEDOM</span></h2>
-<p style="color:#e4e4e7;max-width:28rem;margin-top:.8rem">Weekend trip, family function ya long drive — car ready hai. Bas date batao, advance bharo, drive karo.</p>
-<div class="ctas"><a class="btn big" href="tel:+919028468412">CALL 9028468412</a><a class="btn big" style="background:#16a34a" href="https://wa.me/919028468412">WHATSAPP</a></div>
-</div></div></section>
-</div>
-<footer><div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem">
-<div><b style="color:#fff;font-style:italic">SILVER <span style="color:#e10600">CARZ</span></b> · Self-Drive Car Rentals, Nagpur · 9028468412</div>
-<div>Demo website by Dev Studio &nbsp;<button class="det" style="flex:none;padding:.4rem .8rem" onclick="owner()">Owner Panel</button></div></div></footer>
-<div class="sticky"><a class="call" href="tel:+919028468412">☎ CALL</a><a class="bk" href="#fleet">BOOK A CAR →</a></div>
-
-<dialog id="dlg"></dialog>
+<nav class="logo"><b>SILVER <span>CARZ</span></b><a class="btn" href="tel:9028468412">Call 9028468412</a></nav>
+<header class="hero"><h1>Drive Your<br><em>Dreams</em></h1>
+<p>Self-drive car rentals in Nagpur. Unlimited journeys, unbeatable prices. Book online, pay 30% advance, and drive.</p>
+<div><a class="btn" href="#cars">Book Your Car</a></div></header>
+<section class="sec" id="cars"><h2>Available Cars</h2><div class="grid" id="grid"></div></section>
+<section class="sec"><h2>Terms &amp; Conditions</h2><div class="terms">
+<p>• Valid driving licence and government ID are mandatory at pickup.<br>
+• 30% advance confirms the booking. Balance and refundable security deposit are payable at pickup.<br>
+• Fuel is not included. Return the car with the same fuel level.<br>
+• Late return charges apply per hour. Traffic fines during the trip are the renter's responsibility.<br>
+• The car must not be used for commercial, racing or illegal purposes.<br>
+• Cancellation 24 hours before pickup: full advance refund. Later cancellation: advance is non-refundable.</p></div></section>
+<footer>Silver Carz — Self Drive Car Rental, Nagpur · Call / WhatsApp: 9028468412 · Demo website by Dev Studio</footer>
+<a class="wa" href="https://wa.me/919028468412">WhatsApp</a>
+<dialog id="dlg"><h3 id="dtitle"></h3>
+<label>Your name</label><input id="name" placeholder="Full name">
+<label>Phone</label><input id="phone" placeholder="10-digit mobile">
+<label>Pickup date &amp; time</label><input id="pick" type="datetime-local">
+<label>Return date &amp; time</label><input id="ret" type="datetime-local">
+<p id="summary" style="margin:16px 0;color:#ddd"></p>
+<button class="btn" id="pay" style="width:100%">Pay 30% Advance &amp; Confirm</button>
+<button class="btn" onclick="dlg.close()" style="width:100%;margin-top:10px;background:#333">Cancel</button>
+<p id="done" style="margin-top:14px;color:#4ade80"></p></dialog>
 <script>
-const IMG={
-thar:'https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1200&q=80',
-scorpio:'https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=1200&q=80',
-fortuner:'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1200&q=80',
-innova:'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=1200&q=80',
-creta:'https://images.unsplash.com/photo-1542362567-b07e54358753?w=1200&q=80',
-ertiga:'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1200&q=80',
-city:'https://images.unsplash.com/photo-1550355291-bbee04a92027?w=1200&q=80',
-baleno:'https://images.unsplash.com/photo-1471479917193-f00955256257?w=1200&q=80',
-swift:'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=1200&q=80'};
-const CARS=[
-{n:'Mahindra Thar',c:'SUV',p:3499,d:10000,s:4,f:'Diesel',g:'Manual',m:'15 km/l',b:2,t:'MOST BOOKED',img:IMG.thar,feat:['4x4 Off-Road Ready','Convertible Feel Hard Top','Cruise Control','Touchscreen + CarPlay','All-Terrain Tyres']},
-{n:'Mahindra Scorpio-N',c:'SUV',p:3999,d:10000,s:7,f:'Diesel',g:'Manual',m:'14 km/l',b:4,t:'FAMILY FAVOURITE',img:IMG.scorpio,feat:['7 Seater Captain Comfort','Sunroof','Sony 3D Sound','Cruise Control','Rear AC Vents']},
-{n:'Toyota Fortuner',c:'Luxury',p:5999,d:20000,s:7,f:'Diesel',g:'Automatic',m:'12 km/l',b:5,t:'PREMIUM',img:IMG.fortuner,feat:['Luxury 7 Seater','Automatic Gearbox','Leather Seats','360° Camera','Power Tailgate']},
-{n:'Toyota Innova Crysta',c:'Luxury',p:4499,d:15000,s:7,f:'Diesel',g:'Manual',m:'13 km/l',b:5,t:'',img:IMG.innova,feat:['Captain Seats','Best for Long Trips','Rear AC','Cruise Control','Huge Boot Space']},
-{n:'Hyundai Creta',c:'SUV',p:2999,d:8000,s:5,f:'Petrol',g:'Automatic',m:'17 km/l',b:3,t:'',img:IMG.creta,feat:['Panoramic Sunroof','Automatic','Ventilated Seats','Bose Sound','360° Camera']},
-{n:'Maruti Ertiga',c:'SUV',p:2799,d:8000,s:7,f:'Petrol + CNG',g:'Manual',m:'20 km/l',b:3,t:'BEST VALUE 7-SEATER',img:IMG.ertiga,feat:['7 Seater','CNG Saver','Rear AC','SmartPlay Screen','Low Running Cost']},
-{n:'Honda City',c:'Sedan',p:2499,d:7000,s:5,f:'Petrol',g:'Automatic',m:'18 km/l',b:3,t:'',img:IMG.city,feat:['Premium Sedan','Sunroof','Automatic CVT','Lane Watch Camera','Plush Rear Seat']},
-{n:'Maruti Baleno',c:'Hatchback',p:1699,d:5000,s:5,f:'Petrol',g:'Manual',m:'22 km/l',b:2,t:'',img:IMG.baleno,feat:['Heads-Up Display','360° Camera','Cruise Control','Great Mileage','City Friendly']},
-{n:'Maruti Swift',c:'Hatchback',p:1499,d:5000,s:5,f:'Petrol',g:'Manual',m:'24 km/l',b:2,t:'BUDGET KING',img:IMG.swift,feat:['Best Mileage','Easy to Park','Touchscreen','Perfect City Car','Lowest Price']}];
-const TERMS=[['Driving Licence','Valid original driving licence (minimum 1 year old) + Aadhaar / government ID pickup par mandatory hai.'],['Age Limit','Driver ki age 21 saal ya usse zyada honi chahiye. Luxury cars (Fortuner, Crysta) ke liye 25+.'],['Advance & Confirmation','Booking tabhi confirm hoti hai jab advance payment mil jaye. Advance ke baad car aapke time ke liye lock ho jati hai.'],['Security Deposit','Refundable deposit pickup par liya jata hai (car ke hisaab se ₹5,000–₹20,000). Car sahi condition me return par turant refund.'],['Fuel Policy','Car jitne fuel ke saath mili, utne hi fuel ke saath return karni hai. Kam fuel par difference charge hoga.'],['Kilometre Limit','Per day 300 km included. Extra km par ₹12/km (hatchback/sedan) se ₹20/km (SUV/luxury) charge lagega.'],['Late Return','1 ghante tak grace free. Uske baad per hour charge, 6 ghante se zyada late par pura ek din extra.'],['Cancellation','Pickup se 24 ghante pehle cancel karne par advance 100% refund. 24 ghante ke andar advance non-refundable.'],['Damage & Challan','Trip ke dauran hue damage, traffic challan ya toll ki zimmedari customer ki hogi. Insurance claim me deductible customer dega.'],['Prohibited Use','Car me smoking/alcohol, racing, ya kisi aur ko chalane dena (bina bataye) strictly mana hai.']];
-const $=id=>document.getElementById(id), fmt=n=>'₹'+n.toLocaleString('en-IN');
-let bookings=JSON.parse(localStorage.getItem('sc_bookings')||'[]'), cat='ALL', cur=null, step=1, plan='adv', method='UPI', cust={};
-const mq='THAR ✦ SCORPIO-N ✦ FORTUNER ✦ INNOVA CRYSTA ✦ CRETA ✦ ERTIGA ✦ HONDA CITY ✦ BALENO ✦ SWIFT ✦ SELF-DRIVE NAGPUR ✦ ';
-$('mq').textContent=mq+mq;
-$('termsBox').innerHTML=TERMS.map(t=>`<div>✓ <b style="color:#fff">${t[0]}:</b> ${t[1]}</div>`).join('');
-function dt(d,t){return new Date(d+'T'+t)}
-function range(){return[pick(),ret()]} function pick(){return dt($('pd').value,$('pt').value)} function ret(){return dt($('rd').value,$('rt').value)}
-function locked(car){const[a,b]=range();return bookings.find(x=>x.car===car&&x.status==='confirmed'&&new Date(x.from)<b&&new Date(x.to)>a)}
-function fdate(d){return d.toLocaleString('en-IN',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit'})}
-function setDefaults(){const f=d=>d.toISOString().slice(0,10),t=d=>d.toTimeString().slice(0,5),a=new Date(Date.now()+2*36e5),b=new Date(Date.now()+26*36e5);$('pd').value=f(a);$('pt').value=t(a);$('rd').value=f(b);$('rt').value=t(b)}
-['pd','pt','rd','rt'].forEach(id=>$(id).onchange=render);$('sort').onchange=render;
-$('tabs').innerHTML=['ALL','SUV','SEDAN','HATCHBACK','LUXURY'].map(c=>`<button class="tab${c==='ALL'?' on':''}" onclick="cat='${c}';document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x.textContent==='${c}'));render()">${c}</button>`).join('');
-function render(){const[a,b]=range();$('avail').innerHTML=b>a?`Showing availability for <b style="color:#fff">${fdate(a)}</b> → <b style="color:#fff">${fdate(b)}</b>. Booked cars lock automatically.`:'<span style="color:#f87171">Return must be after pickup — please fix the dates.</span>';
-let list=CARS.filter(c=>cat==='ALL'||c.c.toUpperCase()===cat);
-if($('sort').value==='lo')list=[...list].sort((x,y)=>x.p-y.p);if($('sort').value==='hi')list=[...list].sort((x,y)=>y.p-x.p);
-$('free').textContent=`${CARS.filter(c=>!locked(c.n)).length} of 9 cars available right now in Nagpur`;
-$('grid').innerHTML=list.map(c=>{const L=locked(c.n);return`<article class="card${L?' locked':''}"><div class="im"><img src="${c.img}">${c.t?`<span class="tag">${c.t}</span>`:''}<span class="status${L?' b':''}">${L?'🔒 BOOKED':'● AVAILABLE'}</span>
-<div class="cname">${c.n}<small>${c.c} · ${c.m}</small></div><div class="cprice">${fmt(c.p)}<small>per day</small></div></div>
-<div class="cbody"><div class="specs"><span>👥 ${c.s} Seats</span><span>⛽ ${c.f}</span><span>⚙ ${c.g}</span><span>🧳 ${c.b} Bags</span></div>
-<p class="st${L?' r':''}">${L?'🔒 Booked for your dates · free from '+fdate(new Date(L.to)):'✓ Free now · no upcoming bookings'}</p>
-<div class="row"><button class="det" onclick="details('${c.n}')">DETAILS</button><button class="btn book" ${L?'disabled':''} onclick="book('${c.n}')">${L?'LOCKED 🔒':'BOOK NOW →'}</button></div></div></article>`}).join('')}
-function car(n){return CARS.find(c=>c.n===n)}
-function details(n){cur=car(n);const L=locked(n);$('dlg').innerHTML=`<div class="mhead" style="height:15rem"><img src="${cur.img}"><button class="x" onclick="dlg.close()">✕</button><h3>${cur.n}<br><small style="font-size:.85rem;color:#d4d4d8">${cur.c} · Self-Drive · Nagpur</small></h3></div>
-<div class="mbody"><p style="font-size:1.6rem;font-weight:900;font-style:italic">${fmt(cur.p)} <small style="font-size:.8rem;color:#a1a1aa">per day</small></p>
-<div class="specs" style="margin:1rem 0"><span>${cur.s} Seats</span><span>${cur.f}</span><span>${cur.g}</span><span>${cur.m}</span><span>${cur.b} Bags</span><span>Deposit ${fmt(cur.d)}</span></div>
-<h4 style="font-style:italic">Features</h4><div style="display:grid;grid-template-columns:1fr 1fr;gap:.4rem;margin:.6rem 0;color:#d4d4d8;font-size:.9rem">${[...cur.feat,'300 km/day included','Fully insured & sanitized'].map(f=>`<span><span class="green">✓</span> ${f}</span>`).join('')}</div>
-<h4 style="font-style:italic;margin-top:1rem">Rental Terms</h4><ul style="color:#a1a1aa;font-size:.9rem;line-height:1.8;padding-left:1.1rem"><li>Licence 1yr + Aadhaar</li><li>Deposit ${fmt(cur.d)} refundable</li><li>Advance 30%, balance pickup par</li><li>Fuel same level, late after 1hr grace</li><li>Free cancellation 24h before</li></ul>
-<button class="btn big" style="width:100%;margin-top:1.4rem" ${L?'disabled':''} onclick="book('${cur.n}')">${L?'THIS CAR IS BOOKED / LOCKED 🔒':`BOOK ${cur.n.toUpperCase()} · ${fmt(cur.p)}/DAY →`}</button></div>`;$('dlg').showModal()}
-function days(){return Math.max(1,Math.ceil((ret()-pick())/864e5))}
-function book(n){cur=car(n);step=1;show()}
-function show(){const total=cur.p*days(),adv=Math.round(total*.3);
-let body='';
-if(step===1)body=`<h3 style="font-style:italic">Pickup &amp; Return Time</h3><div class="picker">
-<label>Pickup Date<input type="date" id="bpd" value="${$('pd').value}"></label><label>Pickup Time<input type="time" id="bpt" value="${$('pt').value}"></label>
-<label>Return Date<input type="date" id="brd" value="${$('rd').value}"></label><label>Return Time<input type="time" id="brt" value="${$('rt').value}"></label></div>
-<div class="sum"><div><span>${fdate(pick())} → ${fdate(ret())}</span><b>${days()} day(s)</b></div><div><span>${fmt(cur.p)} × ${days()} day(s)</span><b>${fmt(total)}</b></div>
-<div class="green"><span>Advance to pay now (30%)</span><span>${fmt(adv)}</span></div><div><span>Balance at pickup</span><span>${fmt(total-adv)}</span></div><div><span>Refundable deposit at pickup</span><span>${fmt(cur.d)}</span></div></div>
-<button class="btn big" style="width:100%;margin-top:1rem" onclick="sync();step=2;show()">CONTINUE →</button>`;
-if(step===2)body=`<h3 style="font-style:italic">Your Details</h3>
-<label style="display:block;margin-top:1rem">Full Name *<input id="nm" placeholder="e.g. Rahul Sharma"></label>
-<label style="display:block;margin-top:1rem">Mobile / WhatsApp Number *<input id="ph" placeholder="10-digit mobile number"></label>
-<label style="display:block;margin-top:1rem">Note for Silver Carz (Optional)<textarea id="note" rows="2" placeholder="e.g. Airport pickup chahiye, shaam 6 baje…"></textarea></label>
-<label style="display:flex;gap:.6rem;margin-top:1rem;text-transform:none;font-size:.85rem;color:#d4d4d8;background:#0005;border:1px solid #ffffff1a;border-radius:.8rem;padding:.8rem"><input type="checkbox" id="agree" style="width:auto">Main Terms &amp; Conditions se agree karta/karti hu — valid driving licence + ID pickup par dunga/dungi, deposit refundable hai, aur advance ke baad car mere liye lock ho jayegi.</label>
-<p id="err" style="color:#f87171;margin-top:.6rem"></p>
-<div class="row"><button class="det" onclick="step=1;show()">← BACK</button><button class="btn book" onclick="details2()">PAY ADVANCE →</button></div>`;
-if(step===3){const pay=plan==='adv'?adv:total;body=`<h3 style="font-style:italic">Advance Payment</h3><p style="color:#a1a1aa;font-size:.9rem;margin-top:.5rem">Advance milte hi ${cur.n} aapke time ke liye <b style="color:#f87171">lock</b> ho jayegi — koi aur book nahi kar payega.</p>
-<div class="row"><button class="det" style="${plan==='adv'?'border-color:#e10600;background:#450a0a':''}" onclick="plan='adv';show()">30% ADVANCE<br><b style="font-size:1.4rem">${fmt(adv)}</b><br><small>Baaki ${fmt(total-adv)} pickup par</small></button>
-<button class="det" style="${plan==='full'?'border-color:#e10600;background:#450a0a':''}" onclick="plan='full';show()">FULL PAYMENT<br><b style="font-size:1.4rem">${fmt(total)}</b><br><small>Pickup par sirf deposit</small></button></div>
-<p style="font-size:.75rem;font-weight:800;color:#a1a1aa;margin-top:1rem">PAYMENT METHOD</p><div class="row">${['UPI','Card','Net Banking'].map(m=>`<button class="det" style="${method===m?'border-color:#e10600;background:#450a0a':''}" onclick="method='${m}';show()">${m}</button>`).join('')}</div>
-${method==='UPI'?`<div style="border:1px dashed #ffffff40;border-radius:1rem;padding:1rem;text-align:center;margin-top:1rem"><p style="color:#a1a1aa;font-size:.8rem">UPI ID par pay karo</p><b style="font-size:1.2rem">silvercarz@upi</b><p style="color:#71717a;font-size:.8rem">GPay / PhonePe / Paytm — amount ${fmt(pay)}</p></div>`:''}
-<div class="sum"><div><span>${cur.n} · ${days()} day(s)</span><b>${fmt(total)}</b></div><div class="green"><span>Paying now (${method})</span><span>${fmt(pay)}</span></div><div><span>Balance at pickup</span><span>${fmt(total-pay)}</span></div></div>
-<div class="row"><button class="det" onclick="step=2;show()">← BACK</button><button class="btn book" style="background:#16a34a" id="paybtn" onclick="pay(${pay})">🔒 PAY ${fmt(pay)} &amp; LOCK CAR</button></div>
-<p style="text-align:center;color:#71717a;font-size:11px;margin-top:.8rem">Demo checkout — live website me Razorpay/UPI gateway connect hoga.</p>`}
-if(step===4){const bk=bookings[bookings.length-1];body=`<div style="text-align:center"><div style="width:5rem;height:5rem;border-radius:50%;background:#16a34a;margin:auto;display:grid;place-items:center;font-size:2.2rem">✓</div>
-<h3 style="font-size:1.8rem;font-style:italic;margin-top:1rem">BOOKING <span class="redt">CONFIRMED!</span></h3>
-<p style="color:#a1a1aa;font-size:.9rem">${cur.n} ab aapke liye lock ho gayi hai 🔒 Website par BOOKED dikhegi jab tak return nahi hoti.</p></div>
-<div class="sum"><div><span>Booking ID</span><b>${bk.id}</b></div><div><span>Car</span><b>${cur.n}</b></div><div><span>Pickup</span><span>${fdate(new Date(bk.from))}</span></div><div><span>Return</span><span>${fdate(new Date(bk.to))}</span></div>
-<div class="green"><span>Advance paid (${bk.method})</span><span>${fmt(bk.adv)}</span></div><div><span>Balance at pickup</span><span>${fmt(bk.total-bk.adv)}</span></div><div><span>Refundable deposit</span><span>${fmt(cur.d)}</span></div></div>
-<a class="btn big" style="display:block;text-align:center;background:#16a34a;margin-top:1rem" href="https://wa.me/919028468412?text=${encodeURIComponent(`Hi Silver Carz! Maine website se booking ki hai.\nBooking ID: ${bk.id}\nCar: ${cur.n}\nPickup: ${fdate(new Date(bk.from))}\nReturn: ${fdate(new Date(bk.to))}\nAdvance paid: ${fmt(bk.adv)}\nName: ${bk.name}`)}">WHATSAPP PAR CONFIRM KARO</a>
-<button class="det" style="width:100%;margin-top:.6rem;padding:.9rem" onclick="dlg.close();render()">DONE</button>`}
-$('dlg').innerHTML=`<div class="mhead"><img src="${cur.img}"><button class="x" onclick="dlg.close()">✕</button><h3>${cur.n}<br><small style="font-size:.8rem;color:#d4d4d8">${fmt(cur.p)}/day · Deposit ${fmt(cur.d)} refundable</small></h3></div>
-${step<4?`<div class="prog">${[1,2,3].map(i=>`<i class="${i<=step?'on':''}"></i>`).join('')}</div>`:''}<div class="mbody">${body}</div>`;
-if(!$('dlg').open)$('dlg').showModal()}
-function sync(){$('pd').value=$('bpd').value;$('pt').value=$('bpt').value;$('rd').value=$('brd').value;$('rt').value=$('brt').value}
-function details2(){const nm=$('nm').value.trim(),ph=$('ph').value.replace(/\D/g,'');
-if(nm.length<2)return $('err').textContent='Apna pura naam likho.';
-if(ph.length<10)return $('err').textContent='Sahi 10-digit mobile number likho.';
-if(!$('agree').checked)return $('err').textContent='Terms accept karna zaroori hai.';
-cust={name:nm,phone:ph,note:$('note').value};step=3;show()}
-function pay(amount){$('paybtn').textContent='PROCESSING PAYMENT…';setTimeout(()=>{
-if(locked(cur.n)){alert('Ye car is time ke liye already booked hai.');return}
-bookings.push({id:'SC'+Math.random().toString(36).slice(2,8).toUpperCase(),car:cur.n,from:pick().toISOString(),to:ret().toISOString(),total:cur.p*days(),adv:amount,method,...cust,status:'confirmed'});
-localStorage.setItem('sc_bookings',JSON.stringify(bookings));step=4;show();render()},1600)}
-function owner(){const act=bookings.filter(b=>b.status==='confirmed');
-$('dlg').innerHTML=`<div class="mbody"><button class="x" onclick="dlg.close()">✕</button><h3 style="font-size:1.6rem;font-style:italic">OWNER <span class="redt">PANEL</span></h3>
-<p style="color:#a1a1aa;font-size:.9rem">${act.length} active booking(s) · Advance collected: <span class="green">${fmt(act.reduce((s,b)=>s+b.adv,0))}</span></p>
-${bookings.length?bookings.map((b,i)=>`<div style="border:1px solid ${b.status==='confirmed'?'#7f1d1d':'#ffffff1a'};background:${b.status==='confirmed'?'#450a0a33':'#0005'};border-radius:1rem;padding:1rem;margin-top:1rem">
-<b style="font-style:italic">${b.car}</b> <small style="color:#a1a1aa">${b.id}</small> <span class="status${b.status==='confirmed'?' b':''}" style="position:static;float:right">${b.status==='confirmed'?'🔒 LOCKED / BOOKED':b.status.toUpperCase()}</span>
-<p style="font-size:.9rem;margin-top:.6rem">${b.name} · <a href="tel:${b.phone}" style="color:#fff">${b.phone}</a><br>${fdate(new Date(b.from))} → ${fdate(new Date(b.to))}<br>Total ${fmt(b.total)} · <span class="green">Advance ${fmt(b.adv)} (${b.method})</span> · Balance ${fmt(b.total-b.adv)}${b.note?'<br>Note: '+b.note:''}</p>
-${b.status==='confirmed'?`<div class="row"><button class="btn book" style="background:#16a34a" onclick="upd(${i},'returned')">✓ CAR RETURNED — UNLOCK</button><button class="det" onclick="upd(${i},'cancelled')">CANCEL</button></div>`:''}</div>`).join('')
-:'<div style="border:1px dashed #ffffff33;border-radius:1rem;padding:1.5rem;text-align:center;margin-top:1rem;color:#a1a1aa">Abhi koi booking nahi hai. Customer jaise hi advance dega, booking yaha dikhegi aur car lock ho jayegi.</div>'}
-<p style="color:#71717a;font-size:.8rem;margin-top:1rem">Demo panel — live website me ye sirf owner login ke peeche hoga.</p></div>`;$('dlg').showModal()}
-function upd(i,s){bookings[i].status=s;localStorage.setItem('sc_bookings',JSON.stringify(bookings));render();owner()}
-setDefaults();render();
+const cars=[
+["Mahindra Thar",3499,"SUV · Diesel · Manual · 4 Seats","https://images10.gaadi.com/usedcar_image/D637A029-73C1-4B7A-BF41-F36682AEE3D4/original/ac6d8cb4-1883-4fe7-a3d5-8220469c2a0d.png"],
+["Mahindra Scorpio-N",3999,"SUV · Diesel · Manual · 7 Seats","https://stimg.cardekho.com/images/cms/carnewsimages/editorimages/64748845c5891.jpg"],
+["Toyota Fortuner",5999,"Luxury SUV · Diesel · Automatic · 7 Seats","https://media.egyin.com//ArticleUpload/2025/6/15/fortuner1_1764_115228.jpg"],
+["Toyota Innova Crysta",4499,"MPV · Diesel · Manual · 7 Seats","https://images10.gaadi.com/usedcar_image/UP1A.231005.007/original/77c80ed8-5fcd-485b-8301-98a8fdc046e1.jpg"],
+["Hyundai Creta",2999,"SUV · Petrol · Automatic · 5 Seats","https://www.hyundai.com.mx/dA/fe6dd7b4cb/SUV_vs_sedan_1024x576.jpg/85q/webp/SUV_vs_sedan_1024x576.jpg"],
+["Maruti Ertiga",2499,"MPV · Petrol · Manual · 7 Seats","https://www.timesbull.com/wp-content/uploads/2025/03/Maruti-Ertiga-1-768x576.jpg"],
+["Honda City",2499,"Sedan · Petrol · Automatic · 5 Seats","https://alpes-hub.s3.amazonaws.com/uploads/public/659/46e/40b/65946e40be31b889885796.jpg"],
+["Maruti Baleno",1999,"Hatchback · Petrol · Manual · 5 Seats","https://www.smartprix.com/bytes/wp-content/uploads/2022/02/baleno-2022.jpg"],
+["Maruti Swift",1799,"Hatchback · Petrol · Manual · 5 Seats","https://quickrideselfdrive.com/wp-content/uploads/2024/04/hmei4ta_1508705-1024x640.webp"]];
+let booked=JSON.parse(localStorage.getItem('sc_booked')||'{}');
+let cur=null;
+function render(){grid.innerHTML=cars.map((c,i)=>{const b=booked[i];return `<div class="card">
+<img src="${c[3]}" alt="${c[0]}"><div class="b">
+<span class="badge ${b?'booked':''}">${b?'BOOKED':'AVAILABLE'}</span>
+<h3>${c[0]}</h3><p style="color:#aaa;margin:8px 0">${c[2]}</p>
+<p class="price">₹${c[1].toLocaleString('en-IN')} <small>/ day</small></p>
+<button class="btn" style="width:100%;margin-top:14px" ${b?'disabled':''} onclick="openBook(${i})">${b?'Booked':'Book Now'}</button>
+${b?`<button class="btn" style="width:100%;margin-top:8px;background:#333" onclick="unlock(${i})">Owner: Mark Returned</button>`:''}
+</div></div>`}).join('')}
+function openBook(i){cur=i;dtitle.textContent='Book '+cars[i][0];done.textContent='';upd();dlg.showModal()}
+function days(){const a=new Date(pick.value),b=new Date(ret.value);return Math.max(1,Math.ceil((b-a)/864e5)||1)}
+function upd(){if(cur===null)return;const d=days(),t=cars[cur][1]*d;summary.innerHTML=`${d} day(s) · Total ₹${t.toLocaleString('en-IN')} · Advance (30%) <b>₹${Math.round(t*.3).toLocaleString('en-IN')}</b>`}
+pick.onchange=ret.onchange=upd;
+pay.onclick=()=>{if(!name.value||!phone.value||!pick.value||!ret.value){done.textContent='Please fill name, phone, pickup and return time.';return}
+const id='SC'+Math.random().toString(36).slice(2,8).toUpperCase();
+booked[cur]={id,name:name.value,pick:pick.value,ret:ret.value};
+localStorage.setItem('sc_booked',JSON.stringify(booked));
+done.innerHTML=`Booking confirmed! ID: ${id}. Advance received (demo). The car is now locked as BOOKED.`;
+render();setTimeout(()=>dlg.close(),2200)};
+function unlock(i){delete booked[i];localStorage.setItem('sc_booked',JSON.stringify(booked));render()}
+render();
 </script></body></html>
