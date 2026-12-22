@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Silver Carz — Self Drive Car Rental, Nagpur</title>
+<style>
+*{box-sizing:border-box;margin:0;font-family:Inter,system-ui,Arial,sans-serif}
+body{background:#070708;color:#fff}
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;padding:90px 6vw;background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.25)),url('https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1800&q=80') center/cover;animation:zoom 14s ease-in-out infinite alternate}
+@keyframes zoom{from{background-size:100%}to{background-size:112%}}
+.logo{position:fixed;top:0;left:0;right:0;padding:16px 6vw;display:flex;justify-content:space-between;background:rgba(0,0,0,.72);backdrop-filter:blur(10px);z-index:9}
+.logo b{font-size:24px}.logo span{color:#e11d2e}
+h1{font-size:clamp(44px,8vw,96px);line-height:.95;text-transform:uppercase}
+h1 em{color:#e11d2e;font-style:normal}
+.hero p{max-width:560px;color:#ddd;margin:20px 0;font-size:18px}
+.btn{background:#e11d2e;color:#fff;border:0;padding:15px 26px;border-radius:999px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block}
+.btn:disabled{background:#444;cursor:not-allowed}
+.sec{padding:70px 6vw}h2{font-size:clamp(30px,5vw,52px);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.card{background:#141416;border:1px solid #2a2a2e;border-radius:20px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:#e11d2e}
+.card img{width:100%;height:190px;object-fit:cover}
+.card .b{padding:20px}.price{font-size:26px;font-weight:900}.price small{font-size:13px;color:#aaa}
+.badge{float:right;background:#16a34a;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:800}
+.badge.booked{background:#e11d2e}
+dialog{background:#141416;color:#fff;border:1px solid #333;border-radius:20px;padding:28px;max-width:480px;width:92vw;margin:auto}
+dialog::backdrop{background:rgba(0,0,0,.8)}
+label{display:block;margin:14px 0 6px;color:#bbb;font-size:14px}
+input{width:100%;padding:13px;border-radius:10px;border:1px solid #333;background:#0b0b0c;color:#fff}
+.terms{color:#bbb;line-height:1.8;max-width:900px}
+footer{padding:40px 6vw;border-top:1px solid #222;color:#999}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;padding:15px 20px;border-radius:999px;font-weight:900;text-decoration:none;z-index:9}
+</style></head><body>
+<nav class="logo"><b>SILVER <span>CARZ</span></b><a class="btn" href="tel:9028468412">Call 9028468412</a></nav>
+<header class="hero"><h1>Drive Your<br><em>Dreams</em></h1>
+<p>Self-drive car rentals in Nagpur. Unlimited journeys, unbeatable prices. Book online, pay 30% advance, and drive.</p>
+<div><a class="btn" href="#cars">Book Your Car</a></div></header>
+<section class="sec" id="cars"><h2>Available Cars</h2><div class="grid" id="grid"></div></section>
+<section class="sec"><h2>Terms &amp; Conditions</h2><div class="terms">
+<p>• Valid driving licence and government ID are mandatory at pickup.<br>
+• 30% advance confirms the booking. Balance and refundable security deposit are payable at pickup.<br>
+• Fuel is not included. Return the car with the same fuel level.<br>
+• Late return charges apply per hour. Traffic fines during the trip are the renter's responsibility.<br>
+• The car must not be used for commercial, racing or illegal purposes.<br>
+• Cancellation 24 hours before pickup: full advance refund. Later cancellation: advance is non-refundable.</p></div></section>
+<footer>Silver Carz — Self Drive Car Rental, Nagpur · Call / WhatsApp: 9028468412 · Demo website by Dev Studio</footer>
+<a class="wa" href="https://wa.me/919028468412">WhatsApp</a>
+<dialog id="dlg"><h3 id="dtitle"></h3>
+<label>Your name</label><input id="name" placeholder="Full name">
+<label>Phone</label><input id="phone" placeholder="10-digit mobile">
+<label>Pickup date &amp; time</label><input id="pick" type="datetime-local">
+<label>Return date &amp; time</label><input id="ret" type="datetime-local">
+<p id="summary" style="margin:16px 0;color:#ddd"></p>
+<button class="btn" id="pay" style="width:100%">Pay 30% Advance &amp; Confirm</button>
+<button class="btn" onclick="dlg.close()" style="width:100%;margin-top:10px;background:#333">Cancel</button>
+<p id="done" style="margin-top:14px;color:#4ade80"></p></dialog>
+<script>
+const cars=[
+["Mahindra Thar",3499,"SUV · Diesel · Manual · 4 Seats","photo-1568605117036-5fe5e7bab0b7"],
+["Mahindra Scorpio-N",3999,"SUV · Diesel · Manual · 7 Seats","photo-1533473359331-0135ef1b58bf"],
+["Toyota Fortuner",5999,"Luxury SUV · Diesel · Automatic · 7 Seats","photo-1549317661-bd32c8ce0db2"],
+["Toyota Innova Crysta",4499,"MPV · Diesel · Manual · 7 Seats","photo-1542362567-b07e54358753"],
+["Hyundai Creta",2999,"SUV · Petrol · Automatic · 5 Seats","photo-1552519507-da3b142c6e3d"],
+["Maruti Ertiga",2499,"MPV · Petrol · Manual · 7 Seats","photo-1502877338535-766e1452684a"],
+["Honda City",2499,"Sedan · Petrol · Automatic · 5 Seats","photo-1550355291-bbee04a92027"],
+["Maruti Baleno",1999,"Hatchback · Petrol · Manual · 5 Seats","photo-1494976388531-d1058494cdd8"],
+["Maruti Swift",1799,"Hatchback · Petrol · Manual · 5 Seats","photo-1583121274602-3e2820c69888"]];
+let booked=JSON.parse(localStorage.getItem('sc_booked')||'{}');
+let cur=null;
+function render(){grid.innerHTML=cars.map((c,i)=>{const b=booked[i];return `<div class="card">
+<img src="https://images.unsplash.com/${c[3]}?w=900&q=80" alt="${c[0]}"><div class="b">
+<span class="badge ${b?'booked':''}">${b?'BOOKED':'AVAILABLE'}</span>
+<h3>${c[0]}</h3><p style="color:#aaa;margin:8px 0">${c[2]}</p>
+<p class="price">₹${c[1].toLocaleString('en-IN')} <small>/ day</small></p>
+<button class="btn" style="width:100%;margin-top:14px" ${b?'disabled':''} onclick="openBook(${i})">${b?'Booked':'Book Now'}</button>
+${b?`<button class="btn" style="width:100%;margin-top:8px;background:#333" onclick="unlock(${i})">Owner: Mark Returned</button>`:''}
+</div></div>`}).join('')}
+function openBook(i){cur=i;dtitle.textContent='Book '+cars[i][0];done.textContent='';upd();dlg.showModal()}
+function days(){const a=new Date(pick.value),b=new Date(ret.value);return Math.max(1,Math.ceil((b-a)/864e5)||1)}
+function upd(){if(cur===null)return;const d=days(),t=cars[cur][1]*d;summary.innerHTML=`${d} day(s) · Total ₹${t.toLocaleString('en-IN')} · Advance (30%) <b>₹${Math.round(t*.3).toLocaleString('en-IN')}</b>`}
+pick.onchange=ret.onchange=upd;
+pay.onclick=()=>{if(!name.value||!phone.value||!pick.value||!ret.value){done.textContent='Please fill name, phone, pickup and return time.';return}
+const id='SC'+Math.random().toString(36).slice(2,8).toUpperCase();
+booked[cur]={id,name:name.value,pick:pick.value,ret:ret.value};
+localStorage.setItem('sc_booked',JSON.stringify(booked));
+done.innerHTML=`Booking confirmed! ID: ${id}. Advance received (demo). The car is now locked as BOOKED.`;
+render();setTimeout(()=>dlg.close(),2200)};
+function unlock(i){delete booked[i];localStorage.setItem('sc_booked',JSON.stringify(booked));render()}
+render();
+</script></body></html>
